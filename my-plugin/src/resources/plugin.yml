@@ -1,0 +1,9 @@
+name: SurvivalRPG
+version: 1.0
+main: me.user.survivalrpg.Main
+api-version: '1.21'
+author: User
+commands:
+  fr:
+    description: Познакомиться с игроком поблизости
+    usage: /fr
